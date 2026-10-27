@@ -1,0 +1,21 @@
+App(
+    appid="squidjump",
+    name="Squid Jump",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="squid_app",
+    requires=["gui"],
+    sources=[
+        "game/audio.cpp",
+        "game/main.cpp",
+        "game/platform.cpp",
+        "game/render.cpp",
+        "game/squid_jump.cpp",
+    ],
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_icon=".catalog/icon_10px.png",
+    fap_author="@apfxtech",
+    fap_weburl="https://github.com/apfxtech/FlipperSquidJump.git",
+    fap_version="1.0",
+    fap_description="Squid Jump demake from Splatoon. Ported from Arduboy, game by PrimmR.",
+)

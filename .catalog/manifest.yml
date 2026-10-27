@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/apfxtech/FlipperSquidJump.git
+    commit_sha: "0"
+
+short_description: Squid Jump is a 25-level climbing game for Flipper Zero, a demake from Splatoon
+description: "@.catalog/APPSTORE.md"
+changelog: "@.catalog/CHANGELOG.md"
+screenshots:
+  - ".catalog/screenshots/1.png"
